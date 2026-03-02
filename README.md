@@ -20,6 +20,7 @@ ___
 | Python (Lógica principal) |
 | gTTS (Conversão de texto em fala) |
 | HTML/CSS (Interface do tabuleiro no Colab) |
+| Google GEMINI (Api Key) |
 
 ___
 [**Sistema no Colab**](https://colab.research.google.com/drive/1nLabMb7pfJBeRaeJPLftwND_X7UHFVRz)
